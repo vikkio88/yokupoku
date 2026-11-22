@@ -79,7 +79,7 @@ export function getStoreIcon(store?: string): string {
   const key = (
     store && GAMES_STORES_ICONS[store as GameStore] ? store : "other"
   ) as keyof typeof GAMES_STORES_ICONS;
-  return `https://simpleicons.org/icons/${GAMES_STORES_ICONS[key]}.svg`;
+  return `https://cdn.simpleicons.org/${GAMES_STORES_ICONS[key]}`;
 }
 
 export type Meta = Record<string, string | boolean | number>;
